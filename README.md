@@ -1,6 +1,6 @@
 # ERP Mobile — Customers, Vendors & Invoices
+<img width="3000" height="1688" alt="erp-1" src="https://github.com/user-attachments/assets/14f66e87-76ed-4492-9082-ecf605c99735" />
 
-Includes the original Splash, Login, Dashboard, Modules and module placeholders.
 
 ## New features
 - Add customer form with validation and local persistence
