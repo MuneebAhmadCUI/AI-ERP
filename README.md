@@ -1,6 +1,10 @@
 # ERP Mobile — Customers, Vendors & Invoices
 <img width="3000" height="1688" alt="erp-1" src="https://github.com/user-attachments/assets/14f66e87-76ed-4492-9082-ecf605c99735" />
-
+<img width="3000" height="1688" alt="erp-2" src="https://github.com/user-attachments/assets/d0a37969-e174-4d5d-a284-6f962879a6d9" />
+<img width="3000" height="1688" alt="erp-3" src="https://github.com/user-attachments/assets/9a6bebd4-ea0b-42f7-86bd-aeb8710524b1" />
+<img width="3000" height="1688" alt="erp-4" src="https://github.com/user-attachments/assets/8d9ecb38-22bc-4661-ac09-707ae7d7c010" />
+<img width="3000" height="1688" alt="erp-5" src="https://github.com/user-attachments/assets/1ea4c84c-dca4-4add-a4b3-c862b2ee9c7b" />
+<img width="3000" height="1688" alt="erp-6" src="https://github.com/user-attachments/assets/bd6a19cc-9bad-471b-9f87-68549681c9cc" />
 
 ## New features
 - Add customer form with validation and local persistence
