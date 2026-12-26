@@ -4,6 +4,8 @@ Demos:
 <img width="328" height="720" alt="demo 1" src="https://github.com/user-attachments/assets/c16a8fbd-9b52-409e-a705-14825df01a05" />
 <img width="328" height="720" alt="demo 2" src="https://github.com/user-attachments/assets/069e6d77-347f-41d4-ba3c-58a96e509493" />
 <img width="328" height="720" alt="demo 3" src="https://github.com/user-attachments/assets/64ce44c5-930b-4211-8cb2-305ad78ce839" />
+<img width="328" height="720" alt="demo 4" src="https://github.com/user-attachments/assets/9ca19fbe-f80e-4176-9b91-e9a42b8eefe7" />
+<img width="328" height="720" alt="demo 5" src="https://github.com/user-attachments/assets/d669f3c8-bc31-4755-8389-3cb9e4365b57" />
 
 Sldes:
 <img width="3000" height="1688" alt="erp-1" src="https://github.com/user-attachments/assets/14f66e87-76ed-4492-9082-ecf605c99735" />
