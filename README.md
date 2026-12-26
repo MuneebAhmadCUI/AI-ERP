@@ -1,8 +1,9 @@
 # ERP Mobile — Customers, Vendors & Invoices
-Video Demos:
-https://github.com/user-attachments/assets/70686d45-8bd6-4db6-9df9-74e024d193fc
+Demos:
 
-<img width="488" height="1080" alt="demo 1" src="https://github.com/user-attachments/assets/1a9ccc37-f27a-484e-a05b-fa4b06b584a9" />
+<img width="328" height="720" alt="demo 1" src="https://github.com/user-attachments/assets/c16a8fbd-9b52-409e-a705-14825df01a05" />
+<img width="328" height="720" alt="demo 2" src="https://github.com/user-attachments/assets/069e6d77-347f-41d4-ba3c-58a96e509493" />
+<img width="328" height="720" alt="demo 3" src="https://github.com/user-attachments/assets/64ce44c5-930b-4211-8cb2-305ad78ce839" />
 
 Sldes:
 <img width="3000" height="1688" alt="erp-1" src="https://github.com/user-attachments/assets/14f66e87-76ed-4492-9082-ecf605c99735" />
