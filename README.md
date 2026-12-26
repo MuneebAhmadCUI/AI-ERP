@@ -7,7 +7,7 @@ Demos:
 <img width="328" height="720" alt="demo 4" src="https://github.com/user-attachments/assets/9ca19fbe-f80e-4176-9b91-e9a42b8eefe7" />
 <img width="328" height="720" alt="demo 5" src="https://github.com/user-attachments/assets/d669f3c8-bc31-4755-8389-3cb9e4365b57" />
 
-Sldes:
+Slides:
 <img width="3000" height="1688" alt="erp-1" src="https://github.com/user-attachments/assets/14f66e87-76ed-4492-9082-ecf605c99735" />
 <img width="3000" height="1688" alt="erp-2" src="https://github.com/user-attachments/assets/d0a37969-e174-4d5d-a284-6f962879a6d9" />
 <img width="3000" height="1688" alt="erp-3" src="https://github.com/user-attachments/assets/9a6bebd4-ea0b-42f7-86bd-aeb8710524b1" />
